@@ -1,0 +1,13 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="vista-background" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#vista-background)"/>
+  <path d="M9 13H19.4L32 42.2L44.6 13H55L36.7 54H27.3L9 13Z" fill="white"/>
+  <path d="M23.3 30.2H40.7L32 50.4L23.3 30.2Z" fill="#2DD4BF"/>
+  <path d="M41.2 26.8H55.2" stroke="#2DD4BF" stroke-width="3.6" stroke-linecap="round"/>
+  <circle cx="49.4" cy="16.2" r="4.3" fill="#2DD4BF"/>
+</svg>
